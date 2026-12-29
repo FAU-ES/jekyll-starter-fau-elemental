@@ -28,7 +28,7 @@ jobs:
           BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
         run: |
           bundle exec jekyll build \
-            --destination .8_site \
+            --destination ./_site \
             --config ./_config.yml \
             --baseurl "/${{ github.event.repository.name }}"
 
