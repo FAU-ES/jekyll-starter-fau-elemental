@@ -1,19 +1,9 @@
-name: Deploy Docs to gh-pages
+name: Deploy to gh-pages
 
 on:
   push:
     branches:
       - main
-    paths:
-      - "docs/**"
-      - "_layouts/**"
-      - "_includes/**"
-      - "assets/**"
-      - "lib/**"
-      - "_data/**"
-      - "Gemfile"
-      - "*.gemspec"
-      - ".github/workflows/docs-gh-pages.yml"
   workflow_dispatch:
 
 permissions:
@@ -32,21 +22,20 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
 
-      - name: Build documentation site into docs/_site
+      - name: Build documentation site into _site
         env:
           JEKYLL_ENV: production
           BUNDLE_GEMFILE: ${{ github.workspace }}/Gemfile
         run: |
           bundle exec jekyll build \
-            --source docs \
-            --destination docs/_site \
-            --config docs/_config.yml \
+            --destination .8_site \
+            --config ./_config.yml \
             --baseurl "/${{ github.event.repository.name }}"
 
-      - name: Deploy docs/_site to gh-pages branch
+      - name: Deploy _site to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: gh-pages
-          publish_dir: ./docs/_site
+          publish_dir: ./_site
           force_orphan: true
