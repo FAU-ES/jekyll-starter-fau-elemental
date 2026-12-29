@@ -1,0 +1,26 @@
+header_direct_links:
+  - title: "About"
+    url: "/about/"
+
+main_menu:
+  - title: "About"
+    url: "/about/"
+    children:
+    - title: "Subpage"
+      url: "/about/subpage/"
+  - title: "Events"
+    url: "/events/"
+
+footer_menu:
+  - title: "Imprint"
+    url: "/imprint/"
+  - title: "Privacy"
+    url: "/privacy/"
+  - title: "Accessibility"
+    url: "/accessibility/"
+
+error_page_menu:
+  - title: "Home"
+    url: "/"
+  - title: "Search"
+    url: "/search/"

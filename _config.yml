@@ -1,0 +1,43 @@
+title: "Chair Name"
+subtitle: "Faculty of Engineering"
+url: "https://fau.de"
+baseurl: ""
+lang: "en"
+
+theme: jekyll-theme-fau-elemental
+
+plugins:
+  - jekyll-theme-fau-elemental
+  - jekyll-seo-tag
+
+fau_theme:
+  website_type: "chair"
+  faculty: "nat"
+  language: "en"
+  instance_title: "Chair Name"
+  instance_description: "Department, Faculty"
+  instance_university_name: "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+  contact_address_name: "Chair Name"
+  instance_street: "Martensstr. 3"
+  instance_city: "91058 Erlangen"
+  instance_country: "Germany"
+  instance_phone: "+49 9131 85-0"
+  instance_email: "info@example.fau.de"
+  show_search: true
+  show_language_switcher: false
+
+legal:
+  preset: "fau"
+  imprint_responsible_person_organization: "Chair Name"
+  imprint_responsible_person_name: "Prof. Dr. Name"
+  imprint_responsible_person_street: "Martensstr. 3"
+  imprint_responsible_person_postal_code: "91058"
+  imprint_responsible_person_city: "Erlangen"
+  imprint_responsible_person_email: "info@example.fau.de"
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts
+  - .build
