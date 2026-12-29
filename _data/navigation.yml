@@ -24,3 +24,8 @@ error_page_menu:
     url: "/"
   - title: "Search"
     url: "/search/"
+
+social_links:
+  - name: "GitHub"
+    platform: "github"
+    url: "https://github.com/FAU-ES/jekyll-starter-fau-elemental"
