@@ -16,7 +16,16 @@ image_credits:
 
 ## Welcome
 
-Replace this section with your chair's overview, featured research highlights, and news.
+This is a template website for the FAU-Elemental Jekyll port. See the GitHub repository for the site's source files:
+<https://github.com/FAU-ES/jekyll-starter-fau-elemental>. 
+
+The description of the usage of this theme can be found at <https://fau-es.github.io/jekyll-theme-fau-elemental/>.
+
+
+{% include elements/alert.html
+   style="info"
+   content="**Information:** Note that this page, and theme's files are hosted on GitHub and not on the FAU's servers!"
+%}
 
 ## Posts
 

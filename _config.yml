@@ -1,5 +1,5 @@
-title: "Chair Name"
-subtitle: "Faculty of Engineering"
+title: "Site title"
+subtitle: "Faculty of Whatever"
 url: ""
 baseurl: ""
 lang: "en"
@@ -12,6 +12,7 @@ plugins:
 
 fau_theme:
   website_type: "chair"
+#  orga_id: "1413000000" # organizational entity identifier
   faculty: "nat"
   language: "en"
   instance_title: "Chair Name"
