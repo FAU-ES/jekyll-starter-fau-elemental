@@ -1,0 +1,177 @@
+[
+  
+  
+  
+
+  
+    
+    
+    
+    {
+      "title": "Introducing FAU Elemental for Jekyll",
+      "url": "/jekyll-starter-fau-elemental/2026/12/30/introducing-fau-elemental-jekyll/",
+      "date": "2026-12-30 08:00:00",
+      "isoDate": "2026-12-30T08:00:00+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "post",
+      "typeLabel": "Post",
+      "category": "Category1",
+      "image": "/jekyll-starter-fau-elemental/images/tropical_reef1.png",
+      "excerpt": "This is the excerpt of the post.",
+      "content": "The original design - composed differently: The Jekyll port of FAU-Elemental Why? Static website: Less compute, smaller attack surfaces - better for the environment, as fast as it gets. No PHP. Markdown editing: Use text-only editing, no clicking in a browser window. Offline editing: Build files are always accessible. Edit offline, rebuild in seconds. Programmable templating: Use Liquid for filling templates from .yaml/.csv files. Generate pages with plugins or ruby."
+    },
+  
+    
+    
+    
+    {
+      "title": "About this site",
+      "url": "/jekyll-starter-fau-elemental/about/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "/jekyll-starter-fau-elemental/images/tropical_reef1.png",
+      "excerpt": "This is a starter website of the FAU-ELemental jekyll port.",
+      "content": "This is a starter website of the FAU-ELemental jekyll port."
+    },
+  
+    
+    
+    
+    {
+      "title": "Accessibility Statement",
+      "url": "/jekyll-starter-fau-elemental/accessibility/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    },
+  
+    
+    
+    
+    {
+      "title": "Events",
+      "url": "/jekyll-starter-fau-elemental/events/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    },
+  
+    
+    
+    
+    {
+      "title": "Imprint",
+      "url": "/jekyll-starter-fau-elemental/imprint/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    },
+  
+    
+    
+    
+    {
+      "title": "FAU-Elemental Jekyll starter",
+      "url": "/jekyll-starter-fau-elemental/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "Welcome This is a template website for the FAU-Elemental Jekyll port. See the GitHub repository for the site’s source files. Information: Note that this page, and theme’s files are hosted...",
+      "content": "Welcome This is a template website for the FAU-Elemental Jekyll port. See the GitHub repository for the site’s source files. Information: Note that this page, and theme’s files are hosted on GitHub and not on the FAU’s servers! The instruction on how to use this theme can be found at https://fau-es.github.io/jekyll-theme-fau-elemental/. Posts Posts are listed here in a Teaser grid. 30 DEC 2026 Category1 Introducing FAU Elemental for Jekyll This is the excerpt of the post. This is the excerpt of the post. Read more about Introducing FAU Elemental for Jekyll Events Posts are listed here in an Events list. 30 Dec 09:30 &ndash; 17:00 Deployment of an FAU-Elemental Jekyll Theme website Everywhere Show All Events"
+    },
+  
+    
+    
+    
+    {
+      "title": "Privacy Policy",
+      "url": "/jekyll-starter-fau-elemental/privacy/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    },
+  
+    
+    
+    
+    {
+      "title": "A random subpage",
+      "url": "/jekyll-starter-fau-elemental/about/subpage/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "This is a random subpage.",
+      "content": "This is a random subpage."
+    },
+  
+    
+    
+    
+    {
+      "title": "Category1",
+      "url": "/jekyll-starter-fau-elemental/category1/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    },
+  
+    
+    
+    
+    {
+      "title": "Category2",
+      "url": "/jekyll-starter-fau-elemental/category2/",
+      "date": "2026-12-30 12:44:44",
+      "isoDate": "2026-12-30T12:44:44+00:00",
+      "displayDate": "30.12.2026",
+      "typeKey": "page",
+      "typeLabel": "Page",
+      "category": "",
+      "image": "",
+      "excerpt": "",
+      "content": ""
+    }
+  
+]
