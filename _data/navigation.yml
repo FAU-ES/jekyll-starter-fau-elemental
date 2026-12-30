@@ -29,3 +29,11 @@ social_links:
   - name: "GitHub"
     platform: "github"
     url: "https://github.com/FAU-ES/jekyll-starter-fau-elemental"
+
+footer_important_links:
+   - title: "StudOn"
+     url: "https://studon.fau.de/"
+   - title: "campo"
+     url: "https://campo.fau.de/"
+   - title: "IdM"
+     url: "https://idm.fau.de/"

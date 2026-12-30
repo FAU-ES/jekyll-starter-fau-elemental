@@ -19,19 +19,23 @@ image_credits:
 This is a template website for the FAU-Elemental Jekyll port. See the GitHub repository for the site's source files:
 <https://github.com/FAU-ES/jekyll-starter-fau-elemental>. 
 
-The description of the usage of this theme can be found at <https://fau-es.github.io/jekyll-theme-fau-elemental/>.
-
 
 {% include elements/alert.html
    style="info"
    content="**Information:** Note that this page, and theme's files are hosted on GitHub and not on the FAU's servers!"
 %}
 
+The description of the usage of this theme can be found at <https://fau-es.github.io/jekyll-theme-fau-elemental/>.
+
 ## Posts
+
+Posts are listed here in a [Teaser grid](https://fau-es.github.io/jekyll-theme-fau-elemental/includes/teaser-grid/).
 
 {% include components/teaser-grid.html items=site.posts variant="post" layout="3m" limit=3 heading_level="h3" %}
 
 ## Events 
+
+Posts are listed here in an [Events list](https://fau-es.github.io/jekyll-theme-fau-elemental/includes/events/).
 
 {% include events/events.html
    display="teaser"

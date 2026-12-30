@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Introducing FAU Elemental for Jekyll"
-date: 2026-09-15 10:00:00 +0200
+date: 2026-12-30 10:00:00 +0200
 author: "Example Author"
 categories: ["Category1", "Category2"]
 tags: ["jekyll", "fau-elemental", "design-system"]
@@ -13,12 +13,12 @@ image_credits:
 excerpt: "This is the excerpt of the post."
 ---
 
-This is an example post.
+The original design - composed differently: **The Jekyll port of FAU-Elemental**
 
-## Feel free to use this 
+## Why?
 
-* **Zero external CDN dependencies** for core typography, icons, and layout stylesheets.
-* **Modular Liquid includes** mirroring Gutenberg core blocks, theme components, and RRZE Elements Blocks.
-* **Automated upstream synchronization** for legal templates (`Imprint`, `Privacy Policy`, and `Accessibility Statement`) via `scripts/generate-legal.py`.
+* **Static website**: Less compute, smaller attack surfaces - better for the environment, as fast as it gets. No PHP.
+* **Markdown editing**: Use text-only editing, no clicking in a browser window. 
+* **Offline editing**: Build files are always accessible. Edit offline, rebuild in seconds. 
+* **Programmable templating**: Use Liquid for filling templates from .yaml/.csv files. Generate pages with plugins or ruby.
 
-> Static sites remain fast, secure, and accessible without sacrificing visual parity with central FAU web properties.
