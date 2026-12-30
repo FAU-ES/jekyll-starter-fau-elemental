@@ -1,6 +1,6 @@
-title: "Site title"
+title: "Name of the instance"
 subtitle: "Faculty of Whatever"
-url: ""
+url: "https://fau-es.github.io/jekyll-starter-fau-elemental/"
 baseurl: ""
 lang: "en"
 
@@ -15,26 +15,43 @@ fau_theme:
 #  orga_id: "1413000000" # organizational entity identifier
   faculty: "nat"
   language: "en"
-  instance_title: "Chair Name"
+  instance_title: "Name of the instance"
   instance_description: "Department, Faculty"
   instance_university_name: "Friedrich-Alexander-Universität Erlangen-Nürnberg"
   contact_address_name: "Chair Name"
-  instance_street: "Martensstr. 3"
-  instance_city: "91058 Erlangen"
+  instance_street: "Musterstr. 3"
+  instance_city: "9105A Erlangen"
   instance_country: "Germany"
-  instance_phone: "+49 9131 85-0"
+  instance_phone: "+49 1234567"
   instance_email: "info@example.fau.de"
+  instance_directions_link: false
   show_search: true
-  show_language_switcher: false
+  language_switcher: false
 
 legal:
   preset: "fau"
-  imprint_responsible_person_organization: "Chair Name"
-  imprint_responsible_person_name: "Prof. Dr. Name"
-  imprint_responsible_person_street: "Martensstr. 3"
-  imprint_responsible_person_postal_code: "91058"
+  imprint_responsible_person_organization: "Name of the instance"
+  imprint_responsible_person_name: "Prof. Dr. Muster Exemplar"
+  imprint_responsible_person_street: "Musterstr. 3"
+  imprint_responsible_person_postal_code: "9105A"
   imprint_responsible_person_city: "Erlangen"
   imprint_responsible_person_email: "info@example.fau.de"
+  # Accessibility Statement
+  accessibility_compliance_status_conformity: "-1" # "2" = Full, "1" = Partial, "0" = Non-compliant, "-1" = Unknown
+  accessibility_compliance_status_method: "1"     # "1" = Self-Evaluation, "2" = Third party rating
+  accessibility_compliance_status_creation_date: "15.01.2026"
+  accessibility_compliance_status_last_review_date: "12.12.2026"
+  accessibility_feedback_contact_person: "Web Accessibility Team"
+  accessibility_feedback_contact_email: "accessibility@example.fau.de"
+  accessibility_statement_non_accessible_content_list:
+    pdf_not_accessible: true
+    third_party_documents: true
+    videos_no_subtitles: false
+    maps_no_description: false
+    images_no_alt: true
+    layout_tables: false
+    multilingual_lang_missing: false
+    logo_contrast: false
 
 exclude:
   - Gemfile
