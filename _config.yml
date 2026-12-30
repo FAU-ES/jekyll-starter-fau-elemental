@@ -30,6 +30,7 @@ fau_theme:
 
 legal:
   preset: "fau"
+  imprint_scope_websites: "https://fau-es.github.io/jekyll-starter-fau-elemental/"
   imprint_responsible_person_organization: "Name of the instance"
   imprint_responsible_person_name: "Prof. Dr. Muster Exemplar"
   imprint_responsible_person_street: "Musterstr. 3"
